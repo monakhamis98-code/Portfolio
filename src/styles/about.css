@@ -1,0 +1,215 @@
+  .about-wrapper {
+    width: 100%;      
+    max-width: 1226px;
+    height: 530px;
+    margin: 0 auto;
+    padding: 0 20px;  
+    display: flex;
+    justify-content: space-between;
+    top: 750px;
+    left: 70px;
+  }
+  
+  .about-image img {
+    width: 509.5px;
+    height: 530px;
+    object-fit: cover;
+    justify-content: center;
+    margin-top: 35px;
+  }
+
+  .about-img {
+    content: url("../assets/images/about.png");
+  }
+  
+  body[data-theme="dark"] .about-img {
+    content: url("../assets/images/about-dark.png");
+  }
+
+  .about-content {
+    width: 598.7px;
+    height: 512.9px;
+    top: 750.04px;
+    left: 697.3px;
+  }
+  
+  .about-content h2 {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    color: #1D2130;
+  }
+  
+  body[data-theme="dark"] .about-content h2 {
+    color: #FFFFFF;
+  }
+  
+  .about-content p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 3%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    margin: 15px 0 40px;
+    color: #1D2130;
+  }
+  
+  body[data-theme="dark"] .about-content p {
+    color: #FFFFFF;
+  }
+  
+  .skill {
+    margin-bottom: 40px;
+  }
+  
+  .skill-title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    margin-bottom: 20px;
+    color: #1D2130;
+  }
+  
+  body[data-theme="dark"] .skill-title {
+    color: #FFFFFF;
+  }
+  
+  .skill-bar {
+    width: 100%;
+    max-width: 587px; 
+    height: 11.06px;
+    border-radius: 6px;
+    background: #EDECEC;
+    position: relative;
+  }
+  
+  .skill-progress {
+    height: 100%;
+    background: #0C96E2;
+    border-radius: 6px;
+    position: relative;
+    animation: fill 1.4s ease forwards;
+  }
+
+  .skill-dot {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translate(50%, -50%);
+    width: 25px;
+    height: 25px;
+    background: #EDECEC;
+    border: 3px solid #0C96E2;
+    border-radius: 50%;
+    box-shadow: 0 4px 7px rgba(0,0,0,0.2);
+  }
+  
+  .skill-tooltip {
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    position: absolute;
+    top: -45px;
+    right: 0;
+    transform: translateX(50%);
+    background: #0C96E1;
+    padding: 4px 6px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  
+  .tooltip-arrow {
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid #0C96E1;
+  }
+  
+  @keyframes fill {
+    from {
+      width: 0;
+    }
+  }
+
+@media (max-width: 1024px) {
+  .about-wrapper {
+    width: 90%;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .skill-bar {
+    width: 100%;
+    max-width: 100%;  
+    height: 8px;
+  }
+  .about-content {
+    width: 90%;
+  }
+  .about-image {
+    order: 2;
+    width: 100%;
+  }
+
+ .about-image img {
+    width: 220px;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-wrapper {
+    width: 90%;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .about-content {
+    width: 50%;
+  }
+
+  .skill-bar {
+    width: 100%;
+    max-width: 100%; 
+    height: 8px;
+  }
+
+  .skill-title {
+    font-size: 14px;
+  }
+
+  .skill-dot {
+    width: 14px;
+    height: 14px;
+  }
+
+  .skill-tooltip {
+    font-size: 8px;
+    top: -28px;
+  }
+
+  .about-image {
+    order: 2;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .about-image img {
+    width: 220px;
+    height: auto;
+  }
+}
