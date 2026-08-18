@@ -7,7 +7,7 @@ import arrowImg from "../assets/icons/arrow.svg"
 import demoIcon from "../assets/icons/demo.svg"
 import screenIcon from "../assets/icons/screen.svg"
 
-
+const BASE_URL = import.meta.env.BASE_URL;
 
 export default function ProjectDetails(){
 
@@ -31,7 +31,7 @@ const projects = [
     languages:"Html , Css , Javascript",
     framework:"Bootstrap",
     libraries:"Vue.js",
-    img:"/images/test.png",
+    img:`${BASE_URL}images/test.png`,
     video:"/videos/test.mp4",
     github:"https://github.com/monakhamis98-code/dental-platform.git",
     live:"https://monakhamis98-code.github.io/dental-platform/"
@@ -44,7 +44,7 @@ const projects = [
     languages:"Html , Css , Javascript",
     framework:"Bootstrap",
     libraries:"Vue.js",
-    img:"/images/bright-smile.png",
+    img:`${BASE_URL}images/bright-smile.png`,
     video:"/videos/bright-smile.mp4",
     github:"https://github.com/monakhamis98-code/bright-smile.git",
     live:"https://monakhamis98-code.github.io/bright-smile/"
@@ -57,7 +57,7 @@ const projects = [
     languages:"Html , Css",
     framework:"Bootstrap",
     libraries:"....",
-    img:"/images/edu-press.png",
+    img:`${BASE_URL}images/edu-press.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051309/edu-press.mp4",
     github:"https://github.com/monakhamis98-code/EduPress.git",
     live:"https://monakhamis98-code.github.io/EduPress/"
@@ -70,7 +70,7 @@ const projects = [
     languages:"Html , Css",
     framework:"Bootstrap",
     libraries:"....",
-    img:"/images/flora.png",
+    img:`${BASE_URL}images/flora.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051461/flora.mp4",
     github:"https://github.com/monakhamis98-code/Flora.git",
     live:"https://monakhamis98-code.github.io/Flora/"
@@ -83,7 +83,7 @@ const projects = [
     languages:"Html , Css , Javascript",
     framework:"Bootstrap",
     libraries:"....",
-    img:"/images/cozy.png",
+    img:`${BASE_URL}images/cozy.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787050519/cozy.mp4",
     github:"https://github.com/monakhamis98-code/Cozy.git",
     live:"https://monakhamis98-code.github.io/Cozy/"
@@ -96,7 +96,7 @@ const projects = [
     languages:"Html , Css , Javascript",
     framework:"Bootstrap",
     libraries:"....",
-    img:"/images/project1.png",
+    img:`${BASE_URL}images/project1.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051610/project1.mp4",
     github:"https://github.com/monakhamis98-code/project1.git",
     live:"https://monakhamis98-code.github.io/project1/"

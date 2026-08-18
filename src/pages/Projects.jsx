@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from "react"
 import "../styles/projects.css"
 import arrowImg from "../assets/icons/arrow.svg"
 
+const BASE_URL = import.meta.env.BASE_URL;
 export default function Projects(){
 
 const [activeVideo, setActiveVideo] = useState(null)
@@ -46,37 +47,37 @@ const projects = [
   {
     title:"Dental Center Management Platform",
     tech:"Html , Css , Javascript",
-    img:"/images/test.png",
+    img:`${BASE_URL}images/test.png`,
     video:"/videos/test.mp4"
   },
   {
     title:"Dental Center Management",
     tech:"Html , Css , Javascript",
-    img:"/images/bright-smile.png",
+    img:`${BASE_URL}images/bright-smile.png`,
     video:"/videos/bright-smile.mp4"
   },
   {
     title:"Learning Management System",
     tech:"Html - Css",
-    img:"/images/edu-press.png",
+    img:`${BASE_URL}images/edu-press.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051309/edu-press.mp4"
   },
   {
     title:"Real estate store",
     tech:"Html - Css ",
-    img:"/images/flora.png",
+    img:`${BASE_URL}images/flora.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051461/flora.mp4"
   },
   {
     title:"Product Display",
     tech:"Html - Css - JavaScript",
-    img:"/images/cozy.png",
+    img:`${BASE_URL}images/cozy.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787050519/cozy.mp4"
   },
   {
     title:"Project",
     tech:"Html - Css - JavaScript",
-    img:"/images/project1.png",
+    img:`${BASE_URL}images/project1.png`,
     video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051610/project1.mp4"
   }
 ]
