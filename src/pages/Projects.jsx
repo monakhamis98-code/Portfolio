@@ -48,13 +48,13 @@ const projects = [
     title:"Dental Center Management Platform",
     tech:"Html , Css , Javascript",
     img:`${BASE_URL}images/test.png`,
-    video:"/videos/test.mp4"
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787055753/test.mp4"
   },
   {
     title:"Dental Center Management",
     tech:"Html , Css , Javascript",
     img:`${BASE_URL}images/bright-smile.png`,
-    video:"/videos/bright-smile.mp4"
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787055469/bright-smile.mp4"
   },
   {
     title:"Learning Management System",

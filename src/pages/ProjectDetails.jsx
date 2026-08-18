@@ -32,7 +32,7 @@ const projects = [
     framework:"Bootstrap",
     libraries:"Vue.js",
     img:`${BASE_URL}images/test.png`,
-    video:"/videos/test.mp4",
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787055753/test.mp4",
     github:"https://github.com/monakhamis98-code/dental-platform.git",
     live:"https://monakhamis98-code.github.io/dental-platform/"
     },
@@ -45,7 +45,7 @@ const projects = [
     framework:"Bootstrap",
     libraries:"Vue.js",
     img:`${BASE_URL}images/bright-smile.png`,
-    video:"/videos/bright-smile.mp4",
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787055469/bright-smile.mp4",
     github:"https://github.com/monakhamis98-code/bright-smile.git",
     live:"https://monakhamis98-code.github.io/bright-smile/"
     },
