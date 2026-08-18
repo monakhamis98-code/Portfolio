@@ -58,7 +58,7 @@ const projects = [
     framework:"Bootstrap",
     libraries:"....",
     img:"/images/edu-press.png",
-    video:"/videos/edu-press.mp4",
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051309/edu-press.mp4",
     github:"https://github.com/monakhamis98-code/EduPress.git",
     live:"https://monakhamis98-code.github.io/EduPress/"
     },
@@ -71,7 +71,7 @@ const projects = [
     framework:"Bootstrap",
     libraries:"....",
     img:"/images/flora.png",
-    video:"/videos/flora.mp4",
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051461/flora.mp4",
     github:"https://github.com/monakhamis98-code/Flora.git",
     live:"https://monakhamis98-code.github.io/Flora/"
     },
@@ -84,7 +84,7 @@ const projects = [
     framework:"Bootstrap",
     libraries:"....",
     img:"/images/cozy.png",
-    video:"/videos/cozy.mp4",
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787050519/cozy.mp4",
     github:"https://github.com/monakhamis98-code/Cozy.git",
     live:"https://monakhamis98-code.github.io/Cozy/"
     },
@@ -97,7 +97,7 @@ const projects = [
     framework:"Bootstrap",
     libraries:"....",
     img:"/images/project1.png",
-    video:"/videos/project1.mp4",
+    video:"https://res.cloudinary.com/mq7l9ho6/video/upload/v1787051610/project1.mp4",
     github:"https://github.com/monakhamis98-code/project1.git",
     live:"https://monakhamis98-code.github.io/project1/"
     }
